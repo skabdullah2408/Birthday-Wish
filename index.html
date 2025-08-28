@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>শুভ জন্মদিন 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <div class="container">
+    <h1 id="bigMsg">শুভ জন্মদিন, প্রিয় ছোট্ট বন্ধু! 🎂</h1>
+    <p id="subMsg">তুমি আজকের পার্টির রাজা/রানী — মজা করো, হাসো আর কেক কেটে আনন্দ করো!</p>
+
+    <div class="controls">
+      <input type="text" id="nameInput" placeholder="বাচ্চার নাম লিখো">
+      <button id="messageChange">Message Update</button>
+    </div>
+
+    <div class="buttons">
+      <button id="partyBtn">🎉 Start Party</button>
+      <button id="stopBtn">⛔ Stop</button>
+    </div>
+
+    <div class="theme">
+      <label for="themeSelect">Theme:</label>
+      <select id="themeSelect">
+        <option value="default">Default</option>
+        <option value="pastel">Pastel</option>
+        <option value="neon">Neon</option>
+      </select>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
